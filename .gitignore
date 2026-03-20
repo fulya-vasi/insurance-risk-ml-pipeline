@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data outputs (nur DB ignorieren)
+data/*.db
+
+# macOS
+.DS_Store
